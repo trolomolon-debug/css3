@@ -1,0 +1,22 @@
+.carta{
+    position:relative;
+    height:400px;
+    background:#fafafa;
+}
+
+.plato{
+
+    position:absolute;
+
+    width:250px;
+    height:180px;
+
+    border:1px solid #ccc;
+
+    top:40px;
+    left:60px;
+
+    padding:20px;
+
+    background:white;
+}
